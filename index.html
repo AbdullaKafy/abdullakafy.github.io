@@ -327,10 +327,10 @@
 <h3 class="text-2xl font-bold mb-4 text-text-light dark:text-text-dark">About Me</h3>
 <div class="space-y-4">
   <p class="text-gray-600 dark:text-gray-300">
-    I am a Ph.D. student in Geography and the Environment at The University of Texas at Austin. My work brings together geospatial artificial intelligence (GeoAI), remote sensing and environmental modeling to answer a practical question: can we trust an environmental exposure map at the scale where people live? My dissertation develops an environmental scale framework that tests whether heat and air quality estimates stay reliable when checked against ground measurement and residents' lived experience, and across different geographic reporting units.
+    I am a Ph.D. student in Geography and the Environment at The University of Texas at Austin. My work brings together geospatial artificial intelligence (GeoAI), remote sensing and environmental modeling to answer a practical question: how much confidence should we place in an environmental exposure estimate before it is used for decisions? My dissertation, EnvScaleFrame, tests whether exposure findings for heat, humidity, wind, air quality and surface conditions stay reliable across different geographic reporting units, field measurements, residents' experiences and levels of data availability.
   </p>
   <p class="text-gray-600 dark:text-gray-300">
-    To ground these models in real conditions, I have measured 200 reference sites across Texas in 15 consecutive seasons since spring 2023, a total of 3,000 site visits with radiometric thermal imaging and dual-sensor instruments. I share this work through GeoXVIEW, an open web platform and citable data deposit. My models train on NVIDIA GPUs, and my tract-level land surface temperature model reaches a spatial cross-validation R&sup2; of 0.896.
+    To ground these models in real conditions, I designed and carried out GeoXVIEW, a field campaign of 200 reference sites across 15 land-cover classes, 12 ecoregions and 5 climate zones in Texas, each measured in 15 consecutive seasons from spring 2023 to fall 2026 (3,000 site visits). At every visit, a radiometric thermal camera, an environmental meter and a particle sensor record more than 15 environmental measurements, from air and surface temperature to humidity, wind and particulate matter, alongside field, thermal and street-level images. My models train on NVIDIA GPUs, and my tract-level land surface temperature model reaches a spatial cross-validation R&sup2; of 0.896.
   </p>
   <p class="text-gray-600 dark:text-gray-300">
     Before UT Austin, I spent six years in applied GIS and climate planning in Bangladesh, including at ICLEI South Asia, where I co-authored the Climate Resilient City Action Plan adopted by Rajshahi City Corporation. I have published 40+ peer-reviewed journal articles, completed 140+ peer reviews for 28 journals including PNAS and Nature Communications, and secured more than $150,000 in fellowships, awards and research grants.
@@ -458,7 +458,9 @@
       <div>
         <p class="text-lg font-semibold">The University of Texas at Austin</p>
         <p class="text-sm text-gray-600 dark:text-gray-300">PhD in Geography and the Environment | CGPA: 4.00 / 4</p>
-        <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Austin, Texas • Fall 2024 – Spring 2028</p>
+        <p class="text-sm text-gray-600 dark:text-gray-300 mt-1"><span class="font-semibold">Dissertation (in progress):</span> <em>EnvScaleFrame: Developing Scale Adaptive Spatial Framework for Reliable Environmental Exposure Modeling Across Geographic Units</em></p>
+        <p class="text-sm text-gray-600 dark:text-gray-300"><span class="font-semibold">Advisor:</span> Dr. Kelley A. Crews</p>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Austin, Texas • Fall 2024 – Spring 2028 (expected)</p>
       </div>
     </div>
 
@@ -486,6 +488,22 @@
         <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Rajshahi, Bangladesh • Spring 2013 – Fall 2017</p>
       </div>
     </div>
+  
+    <div class="pt-2">
+      <h4 class="font-semibold text-primary">Relevant Graduate Coursework (UT Austin)</h4>
+      <div class="flex gap-2 flex-wrap mt-2">
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Advanced Geographic Information Systems</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Geoprocessing</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Seminar in Digital Landscapes</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">LiDAR Analysis</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Regression Analysis in Geography</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">GIS Applications in Social and Environmental Sciences</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Introduction to Geospatial AI</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Seminar in GeoAI</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Longitudinal Data Analysis</span>
+        <span class="flex h-8 items-center rounded-lg bg-primary/10 text-primary px-3 text-sm">Social Statistics: Discrete Multivariate Models</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -503,7 +521,8 @@
         </p>
         <ul class="list-disc ml-5 mt-1 text-sm text-gray-700 dark:text-gray-300 space-y-1">
           <li>Designed a statewide validation network of 1,400 monitoring sites across all 254 Texas counties, stratified into 121 environmental strata.</li>
-          <li>Measured 200 ground reference sites in 15 consecutive seasons (3,000 site visits, 250,000+ calibrated readings).</li>
+          <li>Measured 200 ground reference sites across 15 land-cover classes, 12 ecoregions and 5 climate zones in 15 consecutive seasons (3,000 site visits, 250,000+ calibrated readings).</li>
+          <li>Built the Environmental Exposure Index, which combines heat, air quality, land cover and social vulnerability into one screening measure while still reporting each component separately.</li>
           <li>Reached spatial cross-validation R&sup2; of 0.896 for tract-level land surface temperature with XGBoost, with models trained on NVIDIA GPUs.</li>
           <li>Built GeoXVIEW, an interactive web platform and citable deposit (<a href="https://doi.org/10.26153/tsw/64936" target="_blank" rel="noopener" class="text-primary hover:underline">doi:10.26153/tsw/64936</a>).</li>
         </ul>
@@ -519,8 +538,8 @@
           The University of Texas at Austin | Graduate Teaching Assistant
         </p>
         <ul class="list-disc ml-5 mt-1 text-sm text-gray-700 dark:text-gray-300 space-y-1">
-          <li>Guided 11 students to build a published Google Earth Engine web application each, across 12 weekly labs.</li>
-          <li>Led 2 of 4 lab sections in a 61-student Environmental GIS course (ArcGIS Pro and ArcPy).</li>
+          <li>GRG 440L Land Use/Land Cover Change Practicum: guided 11 students to build a published Google Earth Engine web application each, across 12 weekly labs, and wrote an open-source Python module in geemap and Google Colab for the course.</li>
+          <li>GRG 460G Environmental GIS: led 2 of 4 lab sections in a 61-student course and delivered all 10 graded ArcGIS Pro and ArcPy exercises.</li>
           <li>Taught about 250 students across 4 earlier semesters and advised 20+ early-career researchers to their first publication.</li>
           <li>Fall 2026: graduate teaching assistant in the first semester of the GeoAI Undergraduate Certificate.</li>
         </ul>
@@ -563,7 +582,7 @@
         <ul class="list-disc ml-5 mt-1 text-sm text-gray-700 dark:text-gray-300 space-y-1">
           <li>Co-authored the Climate Resilient City Action Plan adopted by Rajshahi City Corporation in December 2021 (60,748 tCO&#8322; per year of mitigation potential, population 900,000).</li>
             <li>Delivered 20,000 liters per day of drinking water to four districts through a GIZ-funded Water ATM program (about US$110,000).</li>
-            <li>Moved multi-week desktop raster processing to Google Earth Engine pipelines, scaling one workflow to a 127-city study.</li>
+            <li>Moved multi-week desktop raster processing to Google Earth Engine pipelines, building Google Earth Engine pipelines for 10+ cities worldwide that run in under a day.</li>
             <li>Led a ground-truth validation campaign that found a 37.5% satellite overestimation of riverside heat, re-targeting afforestation on 32 riverbank slopes.</li>
             <li>Coordinated 30+ organizations under EU-funded Urban-LEDS II, including UN-Habitat and GIZ; 5 policy documents adopted.</li>
         </ul>
